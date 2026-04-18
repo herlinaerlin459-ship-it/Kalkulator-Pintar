@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KALKULATOR WEB PINTAR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="display">
+            <div id="main-display">0</div>
+        </div>
+
+        <hr class="divider">
+
+        <div class="icon-bar">
+            <span>🕒</span> 
+            <span>📏</span> 
+            <span class="icon-scientific"></span> 
+            <span onclick="deleteLast()" style="cursor:pointer">⌫</span>
+        </div>
+
+        <div class="buttons-grid">
+            <button class="btn-red" onclick="clearAll()">C</button>
+            <button onclick="append('(')">( )</button>
+            <button onclick="append('%')">%</button>
+            <button class="btn-green" onclick="append('/')">÷</button>
+
+            <button onclick="append('7')">7</button>
+            <button onclick="append('8')">8</button>
+            <button onclick="append('9')">9</button>
+            <button class="btn-green" onclick="append('*')">×</button>
+
+            <button onclick="append('4')">4</button>
+            <button onclick="append('5')">5</button>
+            <button onclick="append('6')">6</button>
+            <button class="btn-green" onclick="append('-')">−</button>
+
+            <button onclick="append('1')">1</button>
+            <button onclick="append('2')">2</button>
+            <button onclick="append('3')">3</button>
+            <button class="btn-green" onclick="append('+')">+</button>
+
+            <button onclick="toggleSign()">+/-</button>
+            <button onclick="append('0')">0</button>
+            <button onclick="append('.')">,</button>
+            <button class="btn-equals" onclick="calculate()">=</button>
+        </div>
+
+        <div class="nlp-container">
+            <input type="text" id="nlp-input" placeholder="Contoh: dua mobil ditambah 2">
+            <button onclick="processNLP()" class="btn-nlp">Selesaikan Soal Cerita</button>
+            <div id="nlp-result"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
